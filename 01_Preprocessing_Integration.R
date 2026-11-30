@@ -333,15 +333,3 @@ integrate_Adult <- function() {
   obj <- subset(obj, scDblFinder.class == "singlet")
   saveRDS(obj, file.path(out_dir, "singlets.rds"))
 }
-
-
-# 4. Example execution ---------------------------------------------------------
-
-# A. Process each Stereo-cell sample separately by changing these two settings.
-input_file <- "data/Y40235F9.gem.gz"
-sample_id <- "Y40235F9"
-preprocess_sample(input_file, sample_id)
-
-# B. Run the required integration after all QC objects are available.
-integrate_P1()
-# integrate_Adult()
