@@ -100,13 +100,6 @@ General bioinformatics analyses were performed using R 4.2.2. The corresponding 
 Cell-cell communication analysis was performed separately in an independent R environment using CellChat v2.0.0.
 ## Scope
 
-This repository provides the core computational workflow and illustrative plots.
-It does not include the hearing-loss gene analysis, manual annotation decisions,
-manuscript-specific marker/TF/pathway selections or final figure assembly.
-Example markers and GSEA terms are ranked from the results; four variable regulons
-and one inferred CellChat pathway illustrate plotting. These display choices do
-not constitute biological-priority selection or reproduce the final figure panels.
+This repository provides the core computational workflow and illustrative plots. It does not include manuscript-specific marker/TF/pathway selections or final figure assembly. Example markers and GSEA terms are ranked from the results; four variable regulons and one inferred CellChat pathway illustrate plotting. These display choices do not constitute biological-priority selection or reproduce the final figure panels.
 
-The scripts were syntax-checked and selected calculations and plots were tested
-with synthetic data. Full inference was not rerun on the study data during code
-organization; numerical identity with the published figures is not guaranteed.
+The scripts were syntax-checked and selected calculations and plots were tested with synthetic data. Full inference was not rerun on the study data during code organization; numerical identity with the published figures is not guaranteed.
