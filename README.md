@@ -34,6 +34,8 @@ There is no command-line task selector or automatic whole-study driver.
   study Python environment and run `python 03_SCENIC_Inference.py`.
 - **05:** use SGN–Glia and SGN–Epi as separate input objects. An existing CellChat
   object can be used for plotting without rerunning inference.
+- **06:** provide the mouse hearing-loss gene list. Run gene expression analysis, expression normalization and heatmap generation separately for Adult and P1.
+- **07:** use the integrated adult Seurat object as input. Subcluster Stereo-cell SGN, Glia and epithelial cells separately, assign manual subtype annotations based on the cluster mappings, and save the annotated objects as `Adult_SGN.rds`, `Adult_Glia.rds` and `Adult_Epi.rds`.
 
 Example filenames refer to the study's processed objects. Data, manual biological
 annotations and reference databases are supplied separately; update paths to
