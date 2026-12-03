@@ -12,6 +12,8 @@ the study's principal analysis parameters and include basic plotting examples.
 | 03_SCENIC_Inference.py | Lineage-specific GRNBoost2, motif pruning and AUCell |
 | 04_Regulon_Analysis.R | Mean AUC, relative activity, heatmaps and an example ridge plot |
 | 05_CellChat_Analysis.R | CellChat inference, result tables, a network, a pathway heatmap and an example ligand–receptor bubble plot |
+| 06_Hearing_Loss_Gene_Analysis.R | Human-to-mouse gene symbol conversion, Adult and P1 hearing-loss gene expression analysis and heatmaps |
+| 07_Adult_Subtype_Annotation.R | Adult SGN, glial and epithelial subclustering; UMAP visualization and manual subtype annotation |
 
 ## Use
 
